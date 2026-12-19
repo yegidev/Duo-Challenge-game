@@ -39,6 +39,3 @@ Through this project, I practiced:
 Author
 
 Created by [Yegidev](https://github.com/yegidev)
-## Author
-
-Created by [Your Name](https://github.com/your-username)
